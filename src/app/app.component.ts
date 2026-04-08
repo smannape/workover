@@ -90,7 +90,8 @@ type ActiveTab = 'overview' | 'workover' | 'pddp' | 'statistics' | 'job-success'
   <div class="flex flex-1 overflow-hidden">
 
     <!-- ─── GLOBAL METRICS SIDEBAR ─────────────────────────────────────────── -->
-    <aside class="w-48 border-r flex flex-col shrink-0 overflow-y-auto transition-colors duration-300"
+    <aside class="border-r flex flex-col shrink-0 overflow-hidden transition-all duration-300"
+           [style.width]="navOpen() ? '192px' : '0px'"
            [class]="lightMode() ? 'bg-white border-slate-200' : 'bg-slate-900 border-slate-700/60'">
 
       <div class="px-3 pt-4 pb-3 border-b"
